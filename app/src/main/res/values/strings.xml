@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyProfile</string>
+
+    <!-- Основная информация -->
+    <string name="name">Влад Елагин</string>
+    <string name="age">Возраст: 18 лет</string>
+    <string name="specialization">Android разработчик</string>
+
+    <!-- Статистика -->
+    <string name="followers">Подписчики\n245</string>
+    <string name="posts">Проекты\n18</string>
+    <string name="friends">Друзья\n156</string>
+
+    <!-- Описания для галереи -->
+    <string name="project_android">Мое Android приложение</string>
+    <string name="project_website">Веб-сайт портфолио</string>
+    <string name="certificate_course">Сертификат разработчика</string>
+    <string name="code_example">Пример кода на Kotlin</string>
+    <string name="team_hackathon">Победа в хакатоне</string>
+    <string name="future_plan">Планы развития</string>
+</resources>
